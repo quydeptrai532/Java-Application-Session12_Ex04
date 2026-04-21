@@ -1,0 +1,12 @@
+Phần 1 - Phân tích: Spring Boot quản lý các cấu hình mặc định như thế nào?
+Spring Boot được thiết kế với triết lý "Convention over Configuration" (Ưu tiên quy ước hơn cấu hình). Nó quản lý các cấu hình mặc định thông qua các đặc điểm sau:
+
+Cơ chế Auto-Configuration: Spring Boot chứa sẵn các lớp tự động cấu hình (Auto-configuration classes) nằm trong thư viện lõi (cụ thể là spring-boot-autoconfigure). Khi ứng dụng khởi động, nếu nó thấy một thư viện web (như Tomcat) trên classpath, nó sẽ tự động nạp cấu hình mặc định cho web server (như port 8080).
+
+Ghi đè bằng Externalized Configuration: Spring Boot cho phép bạn dễ dàng "ghi đè" (override) các giá trị mặc định này bằng cách khai báo lại chúng ở bên ngoài mã nguồn, phổ biến nhất là thông qua file application.properties hoặc application.yml.
+
+Có thể tìm thấy danh sách cấu hình này ở đâu?
+
+Tài liệu chính thức: Bạn có thể tra cứu toàn bộ danh sách các thuộc tính cấu hình tại trang chủ tài liệu Spring Boot trong phụ lục "Common Application Properties".
+
+Hỗ trợ từ IDE: Các môi trường phát triển (IDE) hiện đại như IntelliJ IDEA, Eclipse (có cài Spring Tools), hoặc VS Code (với extension Spring Boot) đều hỗ trợ tính năng tự động hoàn thành (auto-completion). Khi bạn gõ server., IDE sẽ tự động hiển thị danh sách các cấu hình khả dụng kèm theo mô tả ngắn và giá trị mặc định của chúng.
